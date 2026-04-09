@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row mt-5">
+    <div class="col-md-8 offset-md-2">
+        <div class="card shadow p-4">
+            <h2 class="mb-4">Escribir un Nuevo Post</h2>
+            
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+                
+                {{ form.media }} 
+                
+                {{ form.as_p }}
+                <button type="submit" class="btn btn-success mt-3">Publicar</button>
+                <a href="{% url 'post_list' %}" class="btn btn-secondary mt-3">Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

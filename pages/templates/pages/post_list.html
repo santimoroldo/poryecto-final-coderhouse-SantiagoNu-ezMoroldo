@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+  <h1>Mis Blogs</h1>
+  <hr>
+  {% for post in posts %}
+    <div>
+      <h3>{{ post.titulo }}</h3>
+      <p>{{ post.subtitulo }}</p>
+      <small>Por: {{ post.autor }} - {{ post.fecha }}</small>
+      <br>
+      <a href="{% url 'post_detail' post.pk %}">Leer más</a>
+      {% if request.user == post.autor %}
+        <span class="ms-3">
+        <a href="{% url 'post_editar' post.id %}" class="btn btn-sm btn-outline-warning">Editar</a>
+        <a href="{% url 'post_borrar' post.id %}" class="btn btn-sm btn-outline-danger">Borrar</a>
+        </span>
+      {% endif %}
+    </div>
+    <hr>
+  {% empty %}
+    <p>No hay páginas aún.</p>
+  {% endfor %}
+{% endblock %}

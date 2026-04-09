@@ -1,0 +1,19 @@
+# Entornos virtuales
+env/
+venv/
+env_sitio/
+
+# Base de datos (¡Requisito clave de Coder!)
+db.sqlite3
+
+# Archivos multimedia subidos por los usuarios (Avatares, fotos)
+media/
+
+# Archivos temporales y cacheados de Python (Basura del sistema)
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuraciones de VS Code o Mac (Opcional pero recomendado)
+.vscode/
+.DS_Store

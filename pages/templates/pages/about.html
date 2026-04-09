@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row mt-5">
+    <div class="col-md-8 offset-md-2 text-center">
+        <h1>Acerca de mí</h1>
+        <p class="lead mt-4">Hola, soy Santiago. Este es mi proyecto final para Coderhouse.</p>
+        <p>Me gusta aprender programación, el heavymetal, y el fubol.</p>
+        <a href="{% url 'post_list' %}" class="btn btn-primary">Ver mis Blogs</a>
+    </div>
+</div>
+{% endblock %}
