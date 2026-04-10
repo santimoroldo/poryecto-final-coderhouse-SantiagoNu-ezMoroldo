@@ -27,6 +27,6 @@ Este proyecto es un Blog completo desarrollado con Django como entrega final par
 6. Iniciar el servidor de desarrollo:
    `python manage.py runserver`
 7. Ingresar a `http://127.0.0.1:8000/pages/` desde el navegador.
-
+8. Link del video en el drive : https://drive.google.com/drive/folders/1n3KG_hyvfk8nMEWpjhYFkUMTk-pscqQx?usp=drive_link
 ---
 *Desarrollado con mucha dedicación, mate y algo de heavy metal de fondo.* 🤘
